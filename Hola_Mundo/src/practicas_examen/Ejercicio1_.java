@@ -7,7 +7,7 @@ public class Ejercicio1_ {
 		Scanner sc = new Scanner(System.in);
 		int num;
 		do {
-			System.out.println("Introduzca un numero: ");
+			System.out.println("Introduzca un numero : ");
 			num = sc.nextInt();
 			if (num>0) {
 				int cuadrado = num*num;
